@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.revenantxspark14_del.twa",
+        "sha256_cert_fingerprints": ["DD:D7:65:2C:55:2F:5F:C1:3F:22:1C:B6:76:25:2A:AC:D4:2C:B3:DE:29:C4:08:4F:05:E5:46:2D:07:F7:F4:1F"]
+      }
+    }]
